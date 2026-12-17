@@ -1,0 +1,9 @@
+{
+  "name": "DANONINO",
+  "short_name": "DANONINO",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f4f0",
+  "theme_color": "#f6eee9",
+  "icons": []
+}
